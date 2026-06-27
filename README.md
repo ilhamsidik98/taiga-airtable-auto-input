@@ -16,7 +16,7 @@ password-protected Airtable "Point Entry Geoseismal" form using Playwright (brow
 
 Fields are located by their **label text**, not by element id (Airtable's input ids are random per session).
 
-## Setup (already done on this machine)
+## Setup the environment
 ```
 npm install
 npx playwright install chromium
