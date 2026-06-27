@@ -1,0 +1,14 @@
+{
+  "name": "taiga-airtable-autoinput",
+  "version": "1.0.0",
+  "description": "Auto-input Taiga user stories into an Airtable form via the Taiga REST API + Playwright.",
+  "type": "module",
+  "scripts": {
+    "fetch": "node src/fetch-taiga.js",
+    "fill": "node src/fill-airtable.js",
+    "inspect": "node src/inspect-form.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

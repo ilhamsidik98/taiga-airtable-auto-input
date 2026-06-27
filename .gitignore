@@ -1,0 +1,20 @@
+# === WAJIB: berisi kredensial (password Taiga) ===
+config.json
+
+# Dependencies
+node_modules/
+
+# Data hasil tarik dari Taiga (regenerasi via `npm run fetch`)
+stories.json
+
+# Output / artefak hasil run & inspeksi
+*.png
+form-dump.json
+form-map.json
+picker-dump.json
+options.json
+assignee-check.json
+
+# Log / misc
+*.log
+.DS_Store

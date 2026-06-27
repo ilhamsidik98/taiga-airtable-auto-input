@@ -1,0 +1,44 @@
+{
+  "taiga": {
+    "baseUrl": "https://taiga.geofisikaugm.id",
+    "username": "YOUR_TAIGA_USERNAME",
+    "password": "YOUR_TAIGA_PASSWORD",
+    "projectSlug": "2025-spectragama",
+    "_comment_milestone": "Set ONE of the following to choose which sprint to pull. Leave both null to pull ALL user stories in the project.",
+    "milestoneId": null,
+    "milestoneName": null
+  },
+
+  "airtable": {
+    "formUrl": "https://airtable.com/appzUTg1KnZYiWnQl/pagfytCExCeUIGSE2/form",
+    "formPassword": "geoseismal"
+  },
+
+  "fixedValues": {
+    "project": "2025 SPECTRAGAMA",
+    "sprint": "4",
+    "year": "2025",
+    "_comment_month": "Month is Format:Integer in the form -> use a number 1-12 (June = 6).",
+    "month": "6"
+  },
+
+  "_comment_urlBase": "How the Airtable 'URL' field is built. <ref> is replaced with the story number.",
+  "urlTemplate": "https://taiga.geofisikaugm.id/project/2025-spectragama/us/<ref>",
+
+  "_comment_assigneeMap": "Maps the Taiga display name -> the exact employee name in the Airtable base. Add one line per person.",
+  "assigneeMap": {
+    "Taiga Name Example": "Airtable Employee Name Example"
+  },
+
+  "_comment_pointSharing": "How to fill 'Point Sharing'. 'equal' = split total points evenly across assignees. 'blank' = leave empty. 'manual' = you edit per story in stories.json before filling.",
+  "pointSharing": "equal",
+
+  "run": {
+    "_comment": "dryRun=true fills the form but does NOT click submit, so you can verify. Set false to actually submit.",
+    "dryRun": true,
+    "headless": false,
+    "delayMs": 800,
+    "_comment_browser": "Use the system browser ('msedge' or 'chrome') because the bundled Chromium is missing its runtime on this machine.",
+    "browserChannel": "msedge"
+  }
+}
